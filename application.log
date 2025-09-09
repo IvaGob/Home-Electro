@@ -1,0 +1,1253 @@
+трав. 27, 2025 6:32:15 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 27, 2025 6:32:16 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 27, 2025 6:32:16 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 27, 2025 6:32:17 ПП com.example.test.HelloApplication start
+SEVERE: Критична помилка під час запуску застосунку
+java.lang.RuntimeException: Це тестовий виняток
+	at com.example.test/com.example.test.HelloApplication.start(HelloApplication.java:36)
+	at javafx.graphics@21/com.sun.javafx.application.LauncherImpl.lambda$launchApplication1$9(LauncherImpl.java:839)
+	at javafx.graphics@21/com.sun.javafx.application.PlatformImpl.lambda$runAndWait$12(PlatformImpl.java:483)
+	at javafx.graphics@21/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics@21/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455)
+	at javafx.graphics@21/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95)
+	at javafx.graphics@21/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics@21/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+трав. 27, 2025 6:32:36 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:32:47 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:32:57 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:32:57 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:33:00 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:33:04 ПП com.example.test.MyController addNewTelevision
+INFO: Додавання нового телевізора
+трав. 27, 2025 6:33:09 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:33:09 ПП com.example.test.MyController selectItem
+SEVERE: Критична помилка під час вибору елементу TreeView
+java.lang.NullPointerException: Cannot invoke "Object.toString()" because "value" is null
+	at com.example.test/com.example.test.MyController.generateUIElements(MyController.java:157)
+	at com.example.test/com.example.test.MyController.selectItem(MyController.java:74)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base@21/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270)
+	at javafx.fxml@21/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml@21/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1855)
+	at javafx.fxml@21/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1726)
+	at javafx.base@21/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base@21/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at javafx.base@21/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at javafx.base@21/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base@21/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base@21/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@21/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base@21/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@21/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base@21/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@21/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base@21/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base@21/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics@21/javafx.scene.Scene$ClickGenerator.postProcess(Scene.java:3688)
+	at javafx.graphics@21/javafx.scene.Scene$MouseHandler.process(Scene.java:3993)
+	at javafx.graphics@21/javafx.scene.Scene.processMouseEvent(Scene.java:1890)
+	at javafx.graphics@21/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2708)
+	at javafx.graphics@21/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics@21/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics@21/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics@21/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics@21/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics@21/com.sun.glass.ui.View.handleMouseEvent(View.java:551)
+	at javafx.graphics@21/com.sun.glass.ui.View.notifyMouse(View.java:937)
+	at javafx.graphics@21/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics@21/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+трав. 27, 2025 6:33:29 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:36:26 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 27, 2025 6:36:26 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 27, 2025 6:36:26 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 27, 2025 6:36:28 ПП com.example.test.HelloApplication start
+SEVERE: Критична помилка під час запуску застосунку
+java.lang.RuntimeException: Це тестовий виняток
+	at com.example.test/com.example.test.HelloApplication.start(HelloApplication.java:36)
+	at javafx.graphics@21/com.sun.javafx.application.LauncherImpl.lambda$launchApplication1$9(LauncherImpl.java:839)
+	at javafx.graphics@21/com.sun.javafx.application.PlatformImpl.lambda$runAndWait$12(PlatformImpl.java:483)
+	at javafx.graphics@21/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics@21/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455)
+	at javafx.graphics@21/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95)
+	at javafx.graphics@21/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics@21/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+трав. 27, 2025 6:37:00 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:02 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:03 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:08 ПП com.example.test.MyController addNewKettle
+INFO: Додавання нового чайника
+трав. 27, 2025 6:37:12 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:12 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:13 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:13 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:17 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:19 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:20 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:22 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:22 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:37:28 ПП com.example.test.MyController deleteAppliance
+INFO: Видалення пристрою{Сігма}.
+трав. 27, 2025 6:38:07 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:39:01 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 27, 2025 6:39:02 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 27, 2025 6:39:02 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 27, 2025 6:39:04 ПП com.example.test.HelloApplication start
+SEVERE: Критична помилка під час запуску застосунку
+java.lang.RuntimeException: Це тестовий виняток
+	at com.example.test/com.example.test.HelloApplication.start(HelloApplication.java:36)
+	at javafx.graphics@21/com.sun.javafx.application.LauncherImpl.lambda$launchApplication1$9(LauncherImpl.java:839)
+	at javafx.graphics@21/com.sun.javafx.application.PlatformImpl.lambda$runAndWait$12(PlatformImpl.java:483)
+	at javafx.graphics@21/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics@21/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455)
+	at javafx.graphics@21/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95)
+	at javafx.graphics@21/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics@21/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+трав. 27, 2025 6:39:15 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:39:30 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:39:32 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:39:36 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:40:17 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 27, 2025 6:40:17 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 27, 2025 6:40:17 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 27, 2025 6:40:39 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 27, 2025 6:40:42 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:44:22 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 27, 2025 6:44:23 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 27, 2025 6:44:23 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 27, 2025 6:44:27 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:44:27 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:44:27 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:44:56 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 27, 2025 6:44:56 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 27, 2025 6:44:56 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 27, 2025 6:45:04 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:45:04 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:45:25 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 27, 2025 6:45:25 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 27, 2025 6:45:25 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 27, 2025 6:45:28 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:45:36 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:46:04 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 27, 2025 6:46:04 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 27, 2025 6:46:04 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 27, 2025 6:46:08 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:46:11 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:46:29 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 27, 2025 6:46:30 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 27, 2025 6:46:30 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 27, 2025 6:46:45 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 27, 2025 6:46:48 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 12:25:11 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:25:12 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:25:12 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:25:32 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:25:34 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:25:43 ДП com.example.test.MyController addNewRobotVacuum
+INFO: Додавання нового робота пилосмока
+трав. 31, 2025 12:26:26 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:26:55 ДП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 12:26:56 ДП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 12:26:56 ДП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+трав. 31, 2025 12:28:35 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:28:35 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:28:35 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:28:38 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:28:40 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:28:42 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:28:44 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:29:33 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:29:33 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:29:33 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:29:35 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:29:37 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:29:37 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:29:54 ДП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 12:29:54 ДП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+трав. 31, 2025 12:30:28 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:30:29 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:30:29 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:30:33 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:30:34 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:30:35 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:30:48 ДП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 12:30:48 ДП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+трав. 31, 2025 12:32:11 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:32:12 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:32:12 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:32:14 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:32:16 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:32:16 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:33:06 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:33:07 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:33:07 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:33:09 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:33:10 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:33:11 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:33:23 ДП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 12:33:23 ДП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+трав. 31, 2025 12:34:33 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:34:34 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:34:34 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:34:37 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:34:37 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:34:38 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:35:03 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:35:07 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:35:08 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:35:17 ДП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 12:35:18 ДП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+трав. 31, 2025 12:40:53 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:40:53 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:40:53 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:40:57 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:40:59 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:41:00 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:42:06 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:42:06 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:42:06 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:42:09 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:42:10 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:42:11 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:04 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:43:05 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:43:05 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:43:08 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:10 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:10 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:22 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:25 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:26 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:36 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:37 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:37 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:46 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:47 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:51 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:52 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:53 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:43:56 ДП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 12:43:56 ДП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+трав. 31, 2025 12:44:29 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 12:44:30 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 12:44:30 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 12:44:32 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:44:34 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:44:39 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:44:42 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:44:43 ДП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 12:44:45 ДП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 12:44:45 ДП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+трав. 31, 2025 8:39:21 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 8:39:22 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 8:39:22 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 8:39:35 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 8:39:35 ПП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+трав. 31, 2025 8:39:53 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 8:39:53 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 8:39:53 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 8:39:56 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 8:39:56 ПП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+трав. 31, 2025 8:58:55 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+трав. 31, 2025 8:58:56 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+трав. 31, 2025 8:58:56 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+трав. 31, 2025 8:58:58 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 8:58:59 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 8:59:00 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 8:59:00 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 8:59:01 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 8:59:01 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+трав. 31, 2025 8:59:05 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+трав. 31, 2025 8:59:05 ПП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+черв. 01, 2025 1:47:28 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+черв. 01, 2025 1:47:28 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+черв. 01, 2025 1:47:28 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 01, 2025 1:47:41 ДП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+черв. 01, 2025 1:47:41 ДП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+черв. 01, 2025 1:47:41 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 01, 2025 1:53:30 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 01, 2025 1:54:00 ДП Database.DataBase loadAllRoomsFromDB
+SEVERE: Критична помилка під час завантаження кімнат з БД.
+com.mongodb.MongoTimeoutException: Timed out while waiting for a server that matches ReadPreferenceServerSelector{readPreference=primary}. Client view of cluster state is {type=UNKNOWN, servers=[{address=localhost:27017, type=UNKNOWN, state=CONNECTING, exception={com.mongodb.MongoSocketOpenException: Exception opening socket}, caused by {java.net.ConnectException: Connection refused: getsockopt}}]
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.logAndThrowTimeoutException(BaseCluster.java:427)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.lambda$selectServer$0(BaseCluster.java:154)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$onExistsAndExpired$16(Timeout.java:236)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$run$10(Timeout.java:201)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.TimePoint.checkedCall(TimePoint.java:99)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.call(Timeout.java:174)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.run(Timeout.java:194)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExistsAndExpired(Timeout.java:233)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExpired(Timeout.java:226)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.selectServer(BaseCluster.java:153)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.SingleServerCluster.selectServer(SingleServerCluster.java:47)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.binding.ClusterBinding.getReadConnectionSource(ClusterBinding.java:82)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getConnectionSource(ClientSessionBinding.java:108)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getReadConnectionSource(ClientSessionBinding.java:88)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSuppliedResource(SyncOperationHelper.java:148)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSourceAndConnection(SyncOperationHelper.java:129)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.lambda$execute$2(FindOperation.java:296)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.lambda$decorateReadWithRetries$13(SyncOperationHelper.java:317)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.async.function.RetryingSyncSupplier.get(RetryingSyncSupplier.java:67)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:307)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:70)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoClusterImpl$OperationExecutorImpl.execute(MongoClusterImpl.java:424)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.execute(MongoIterableImpl.java:156)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.iterator(MongoIterableImpl.java:116)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBase.loadAllRoomsFromDB(DataBase.java:39)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBaseTest.loadAllRoomsTest(DataBaseTest.java:158)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+
+черв. 01, 2025 7:37:04 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+черв. 01, 2025 7:37:04 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+черв. 01, 2025 7:37:04 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 01, 2025 7:37:10 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 7:37:12 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 7:37:12 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 7:37:14 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 7:37:15 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 7:37:16 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 7:37:17 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 7:37:18 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 7:37:47 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+черв. 01, 2025 7:37:48 ПП Database.DataBase close
+INFO: Закриття зв'язку з БД. 
+черв. 01, 2025 7:37:48 ПП Database.DataBase close
+INFO: Зв'язок з БД успішно закрито.
+черв. 01, 2025 7:37:48 ПП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+черв. 01, 2025 9:59:38 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 01, 2025 10:00:08 ПП Database.DataBase loadAllRoomsFromDB
+SEVERE: Критична помилка під час завантаження кімнат з БД.
+com.mongodb.MongoTimeoutException: Timed out while waiting for a server that matches ReadPreferenceServerSelector{readPreference=primary}. Client view of cluster state is {type=UNKNOWN, servers=[{address=localhost:27017, type=UNKNOWN, state=CONNECTING, exception={com.mongodb.MongoSocketOpenException: Exception opening socket}, caused by {java.net.ConnectException: Connection refused: getsockopt}}]
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.logAndThrowTimeoutException(BaseCluster.java:427)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.lambda$selectServer$0(BaseCluster.java:154)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$onExistsAndExpired$16(Timeout.java:236)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$run$10(Timeout.java:201)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.TimePoint.checkedCall(TimePoint.java:99)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.call(Timeout.java:174)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.run(Timeout.java:194)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExistsAndExpired(Timeout.java:233)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExpired(Timeout.java:226)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.selectServer(BaseCluster.java:153)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.SingleServerCluster.selectServer(SingleServerCluster.java:47)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.binding.ClusterBinding.getReadConnectionSource(ClusterBinding.java:82)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getConnectionSource(ClientSessionBinding.java:108)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getReadConnectionSource(ClientSessionBinding.java:88)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSuppliedResource(SyncOperationHelper.java:148)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSourceAndConnection(SyncOperationHelper.java:129)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.lambda$execute$2(FindOperation.java:296)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.lambda$decorateReadWithRetries$13(SyncOperationHelper.java:317)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.async.function.RetryingSyncSupplier.get(RetryingSyncSupplier.java:67)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:307)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:70)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoClusterImpl$OperationExecutorImpl.execute(MongoClusterImpl.java:424)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.execute(MongoIterableImpl.java:156)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.iterator(MongoIterableImpl.java:116)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBase.loadAllRoomsFromDB(DataBase.java:44)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBaseTest.loadAllRoomsTest(DataBaseTest.java:158)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+черв. 01, 2025 10:05:05 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 01, 2025 10:05:35 ПП Database.DataBase loadAllRoomsFromDB
+SEVERE: Критична помилка під час завантаження кімнат з БД.
+com.mongodb.MongoTimeoutException: Timed out while waiting for a server that matches ReadPreferenceServerSelector{readPreference=primary}. Client view of cluster state is {type=UNKNOWN, servers=[{address=localhost:27017, type=UNKNOWN, state=CONNECTING, exception={com.mongodb.MongoSocketOpenException: Exception opening socket}, caused by {java.net.ConnectException: Connection refused: getsockopt}}]
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.logAndThrowTimeoutException(BaseCluster.java:427)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.lambda$selectServer$0(BaseCluster.java:154)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$onExistsAndExpired$16(Timeout.java:236)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$run$10(Timeout.java:201)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.TimePoint.checkedCall(TimePoint.java:99)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.call(Timeout.java:174)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.run(Timeout.java:194)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExistsAndExpired(Timeout.java:233)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExpired(Timeout.java:226)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.selectServer(BaseCluster.java:153)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.SingleServerCluster.selectServer(SingleServerCluster.java:47)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.binding.ClusterBinding.getReadConnectionSource(ClusterBinding.java:82)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getConnectionSource(ClientSessionBinding.java:108)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getReadConnectionSource(ClientSessionBinding.java:88)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSuppliedResource(SyncOperationHelper.java:148)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSourceAndConnection(SyncOperationHelper.java:129)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.lambda$execute$2(FindOperation.java:296)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.lambda$decorateReadWithRetries$13(SyncOperationHelper.java:317)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.async.function.RetryingSyncSupplier.get(RetryingSyncSupplier.java:67)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:307)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:70)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoClusterImpl$OperationExecutorImpl.execute(MongoClusterImpl.java:424)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.execute(MongoIterableImpl.java:156)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.iterator(MongoIterableImpl.java:116)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBase.loadAllRoomsFromDB(DataBase.java:44)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBaseTest.loadAllRoomsTest(DataBaseTest.java:158)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+черв. 01, 2025 10:08:58 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 01, 2025 10:09:28 ПП Database.DataBase loadAllRoomsFromDB
+SEVERE: Критична помилка під час завантаження кімнат з БД.
+com.mongodb.MongoTimeoutException: Timed out while waiting for a server that matches ReadPreferenceServerSelector{readPreference=primary}. Client view of cluster state is {type=UNKNOWN, servers=[{address=localhost:27017, type=UNKNOWN, state=CONNECTING, exception={com.mongodb.MongoSocketOpenException: Exception opening socket}, caused by {java.net.ConnectException: Connection refused: getsockopt}}]
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.logAndThrowTimeoutException(BaseCluster.java:427)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.lambda$selectServer$0(BaseCluster.java:154)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$onExistsAndExpired$16(Timeout.java:236)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$run$10(Timeout.java:201)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.TimePoint.checkedCall(TimePoint.java:99)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.call(Timeout.java:174)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.run(Timeout.java:194)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExistsAndExpired(Timeout.java:233)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExpired(Timeout.java:226)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.selectServer(BaseCluster.java:153)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.SingleServerCluster.selectServer(SingleServerCluster.java:47)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.binding.ClusterBinding.getReadConnectionSource(ClusterBinding.java:82)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getConnectionSource(ClientSessionBinding.java:108)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getReadConnectionSource(ClientSessionBinding.java:88)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSuppliedResource(SyncOperationHelper.java:148)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSourceAndConnection(SyncOperationHelper.java:129)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.lambda$execute$2(FindOperation.java:296)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.lambda$decorateReadWithRetries$13(SyncOperationHelper.java:317)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.async.function.RetryingSyncSupplier.get(RetryingSyncSupplier.java:67)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:307)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:70)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoClusterImpl$OperationExecutorImpl.execute(MongoClusterImpl.java:424)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.execute(MongoIterableImpl.java:156)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.iterator(MongoIterableImpl.java:116)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBase.loadAllRoomsFromDB(DataBase.java:44)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBaseTest.loadAllRoomsTest(DataBaseTest.java:158)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+черв. 01, 2025 10:12:45 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+черв. 01, 2025 10:12:46 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+черв. 01, 2025 10:12:46 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 01, 2025 10:12:50 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 10:12:50 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 10:12:51 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 10:12:52 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 10:12:52 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 10:12:53 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 10:12:53 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 10:12:53 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+черв. 01, 2025 10:12:54 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+черв. 01, 2025 10:12:54 ПП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+черв. 01, 2025 10:16:02 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 01, 2025 10:16:32 ПП Database.DataBase loadAllRoomsFromDB
+SEVERE: Критична помилка під час завантаження кімнат з БД.
+com.mongodb.MongoTimeoutException: Timed out while waiting for a server that matches ReadPreferenceServerSelector{readPreference=primary}. Client view of cluster state is {type=UNKNOWN, servers=[{address=localhost:27017, type=UNKNOWN, state=CONNECTING, exception={com.mongodb.MongoSocketOpenException: Exception opening socket}, caused by {java.net.ConnectException: Connection refused: getsockopt}}]
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.logAndThrowTimeoutException(BaseCluster.java:427)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.lambda$selectServer$0(BaseCluster.java:154)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$onExistsAndExpired$16(Timeout.java:236)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$run$10(Timeout.java:201)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.TimePoint.checkedCall(TimePoint.java:99)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.call(Timeout.java:174)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.run(Timeout.java:194)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExistsAndExpired(Timeout.java:233)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExpired(Timeout.java:226)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.selectServer(BaseCluster.java:153)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.SingleServerCluster.selectServer(SingleServerCluster.java:47)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.binding.ClusterBinding.getReadConnectionSource(ClusterBinding.java:82)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getConnectionSource(ClientSessionBinding.java:108)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getReadConnectionSource(ClientSessionBinding.java:88)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSuppliedResource(SyncOperationHelper.java:148)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSourceAndConnection(SyncOperationHelper.java:129)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.lambda$execute$2(FindOperation.java:296)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.lambda$decorateReadWithRetries$13(SyncOperationHelper.java:317)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.async.function.RetryingSyncSupplier.get(RetryingSyncSupplier.java:67)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:307)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:70)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoClusterImpl$OperationExecutorImpl.execute(MongoClusterImpl.java:424)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.execute(MongoIterableImpl.java:156)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.iterator(MongoIterableImpl.java:116)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBase.loadAllRoomsFromDB(DataBase.java:44)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBaseTest.loadAllRoomsTest(DataBaseTest.java:158)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+черв. 01, 2025 10:21:18 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+черв. 01, 2025 10:21:18 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+черв. 01, 2025 10:21:18 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 01, 2025 10:21:34 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+черв. 01, 2025 10:21:34 ПП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
+черв. 02, 2025 12:06:43 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 02, 2025 12:07:13 ДП Database.DataBase loadAllRoomsFromDB
+SEVERE: Критична помилка під час завантаження кімнат з БД.
+com.mongodb.MongoTimeoutException: Timed out while waiting for a server that matches ReadPreferenceServerSelector{readPreference=primary}. Client view of cluster state is {type=UNKNOWN, servers=[{address=localhost:27017, type=UNKNOWN, state=CONNECTING, exception={com.mongodb.MongoSocketOpenException: Exception opening socket}, caused by {java.net.ConnectException: Connection refused: getsockopt}}]
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.logAndThrowTimeoutException(BaseCluster.java:427)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.lambda$selectServer$0(BaseCluster.java:154)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$onExistsAndExpired$16(Timeout.java:236)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$run$10(Timeout.java:201)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.TimePoint.checkedCall(TimePoint.java:99)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.call(Timeout.java:174)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.run(Timeout.java:194)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExistsAndExpired(Timeout.java:233)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExpired(Timeout.java:226)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.selectServer(BaseCluster.java:153)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.SingleServerCluster.selectServer(SingleServerCluster.java:47)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.binding.ClusterBinding.getReadConnectionSource(ClusterBinding.java:82)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getConnectionSource(ClientSessionBinding.java:108)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getReadConnectionSource(ClientSessionBinding.java:88)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSuppliedResource(SyncOperationHelper.java:148)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSourceAndConnection(SyncOperationHelper.java:129)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.lambda$execute$2(FindOperation.java:296)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.lambda$decorateReadWithRetries$13(SyncOperationHelper.java:317)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.async.function.RetryingSyncSupplier.get(RetryingSyncSupplier.java:67)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:307)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:70)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoClusterImpl$OperationExecutorImpl.execute(MongoClusterImpl.java:424)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.execute(MongoIterableImpl.java:156)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.iterator(MongoIterableImpl.java:116)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBase.loadAllRoomsFromDB(DataBase.java:44)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBaseTest.loadAllRoomsTest(DataBaseTest.java:158)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+
+черв. 02, 2025 12:10:42 ДП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+черв. 02, 2025 12:11:12 ДП Database.DataBase loadAllRoomsFromDB
+SEVERE: Критична помилка під час завантаження кімнат з БД.
+com.mongodb.MongoTimeoutException: Timed out while waiting for a server that matches ReadPreferenceServerSelector{readPreference=primary}. Client view of cluster state is {type=UNKNOWN, servers=[{address=localhost:27017, type=UNKNOWN, state=CONNECTING, exception={com.mongodb.MongoSocketOpenException: Exception opening socket}, caused by {java.net.ConnectException: Connection refused: getsockopt}}]
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.logAndThrowTimeoutException(BaseCluster.java:427)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.lambda$selectServer$0(BaseCluster.java:154)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$onExistsAndExpired$16(Timeout.java:236)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.lambda$run$10(Timeout.java:201)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.TimePoint.checkedCall(TimePoint.java:99)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.call(Timeout.java:174)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.run(Timeout.java:194)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExistsAndExpired(Timeout.java:233)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.time.Timeout.onExpired(Timeout.java:226)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.BaseCluster.selectServer(BaseCluster.java:153)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.connection.SingleServerCluster.selectServer(SingleServerCluster.java:47)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.binding.ClusterBinding.getReadConnectionSource(ClusterBinding.java:82)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getConnectionSource(ClientSessionBinding.java:108)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.ClientSessionBinding.getReadConnectionSource(ClientSessionBinding.java:88)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSuppliedResource(SyncOperationHelper.java:148)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.withSourceAndConnection(SyncOperationHelper.java:129)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.lambda$execute$2(FindOperation.java:296)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.SyncOperationHelper.lambda$decorateReadWithRetries$13(SyncOperationHelper.java:317)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.async.function.RetryingSyncSupplier.get(RetryingSyncSupplier.java:67)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:307)
+	at org.mongodb.driver.core@5.3.0/com.mongodb.internal.operation.FindOperation.execute(FindOperation.java:70)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoClusterImpl$OperationExecutorImpl.execute(MongoClusterImpl.java:424)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.execute(MongoIterableImpl.java:156)
+	at org.mongodb.driver.sync.client@5.3.0/com.mongodb.client.internal.MongoIterableImpl.iterator(MongoIterableImpl.java:116)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBase.loadAllRoomsFromDB(DataBase.java:44)
+	at com.example.test@1.0-SNAPSHOT/Database.DataBaseTest.loadAllRoomsTest(DataBaseTest.java:158)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+
+вер. 09, 2025 7:20:37 ПП com.example.test.HelloApplication start
+INFO: Запуск застосунку.
+вер. 09, 2025 7:20:38 ПП com.example.test.MyController initialize
+INFO: Ініціалізація контролера.
+вер. 09, 2025 7:20:38 ПП Database.DataBase loadAllRoomsFromDB
+INFO: Завантаження кімнат з БД.
+вер. 09, 2025 7:20:43 ПП com.example.test.MyController selectItem
+INFO: Вибір елементу з TreeView
+вер. 09, 2025 7:20:47 ПП Database.DataBase saveRooms
+INFO: Збереження кімнат в БД
+вер. 09, 2025 7:20:48 ПП com.example.test.HelloApplication lambda$start$0
+INFO: Закриття застосунку.
